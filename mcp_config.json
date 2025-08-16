@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "amazon-sde-jobs": {
+      "command": "python3",
+      "args": [
+        "/mnt/c/Users/wwwma/Documents/MCP_Server/amazon_sde_mcp.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "LOG_LEVEL": "INFO",
+        "PYTHONPATH": "/mnt/c/Users/wwwma/Documents/MCP_Server"
+      }
+    }
+  }
+}
